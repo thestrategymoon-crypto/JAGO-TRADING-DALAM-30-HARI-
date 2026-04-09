@@ -687,6 +687,200 @@
 
   .btn-secondary:hover { border-color: rgba(255,255,255,0.35); transform: translateY(-2px); }
 
+  /* ── EXCHANGE SECTION ── */
+  .exchange-section {
+    padding: 80px 24px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .exchange-intro {
+    text-align: center;
+    margin-bottom: 48px;
+  }
+
+  .exchange-quote {
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: clamp(22px, 3.5vw, 34px);
+    line-height: 1.3;
+    margin-bottom: 16px;
+  }
+
+  .exchange-quote em {
+    font-style: normal;
+    color: var(--gold);
+  }
+
+  .exchange-sub {
+    font-size: 15px;
+    color: var(--white-dim);
+    line-height: 1.7;
+    max-width: 560px;
+    margin: 0 auto;
+  }
+
+  .exchange-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+    gap: 20px;
+  }
+
+  .exchange-card {
+    background: var(--dark3);
+    border: 1px solid rgba(255,255,255,0.07);
+    border-radius: 24px;
+    padding: 36px 32px;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+  }
+
+  .exchange-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(255,255,255,0.14);
+  }
+
+  .exchange-card.bybit {
+    background: linear-gradient(145deg, #1A1A1A 0%, #1a1408 100%);
+    border-color: rgba(245,200,66,0.15);
+  }
+
+  .exchange-card.mexc {
+    background: linear-gradient(145deg, #1A1A1A 0%, #0d1a12 100%);
+    border-color: rgba(0,229,160,0.12);
+  }
+
+  .exchange-card::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -60px;
+    width: 180px; height: 180px;
+    border-radius: 50%;
+    opacity: 0.05;
+  }
+
+  .bybit::before { background: var(--gold); }
+  .mexc::before { background: var(--green); }
+
+  .ex-logo-wrap {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 24px;
+  }
+
+  .ex-logo {
+    width: 52px; height: 52px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+
+  .bybit .ex-logo {
+    background: rgba(245,200,66,0.12);
+    color: var(--gold);
+    border: 1px solid rgba(245,200,66,0.25);
+  }
+
+  .mexc .ex-logo {
+    background: rgba(0,229,160,0.12);
+    color: var(--green);
+    border: 1px solid rgba(0,229,160,0.2);
+  }
+
+  .ex-name {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 22px;
+  }
+
+  .ex-tagline {
+    font-size: 12px;
+    color: var(--white-dim);
+    margin-top: 2px;
+    font-family: 'Space Mono', monospace;
+  }
+
+  .ex-copy {
+    font-size: 15px;
+    color: var(--white);
+    line-height: 1.75;
+    margin-bottom: 24px;
+    opacity: 0.85;
+  }
+
+  .ex-perks {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 28px;
+  }
+
+  .ex-perk {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--white-dim);
+    line-height: 1.5;
+  }
+
+  .ex-perk-icon {
+    font-size: 14px;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  .btn-exchange {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    padding: 14px 24px;
+    border-radius: 14px;
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    transition: all 0.25s ease;
+    letter-spacing: 0.01em;
+  }
+
+  .bybit .btn-exchange {
+    background: var(--gold);
+    color: var(--dark);
+  }
+
+  .bybit .btn-exchange:hover {
+    background: #ffd84d;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(245,200,66,0.25);
+  }
+
+  .mexc .btn-exchange {
+    background: var(--green);
+    color: var(--dark);
+  }
+
+  .mexc .btn-exchange:hover {
+    background: #33ffb8;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0,229,160,0.2);
+  }
+
+  .ex-disclaimer {
+    text-align: center;
+    margin-top: 24px;
+    font-size: 12px;
+    color: var(--white-dim);
+    opacity: 0.6;
+    font-family: 'Space Mono', monospace;
+  }
+
   /* ── FOOTER ── */
   footer {
     padding: 32px 24px;
@@ -1454,6 +1648,65 @@
   </div>
 </section>
 
+<!-- EXCHANGE AFFILIATE -->
+<section class="exchange-section">
+  <div class="exchange-intro">
+    <div class="section-label" style="text-align:center; margin-bottom:16px;">Langkah Pertama yang Nyata</div>
+    <div class="exchange-quote">
+      Ilmu tanpa arena adalah teori.<br>
+      <em>Mulai perjalananmu di tempat yang tepat.</em>
+    </div>
+    <p class="exchange-sub">
+      Setelah 30 hari belajar, kamu butuh platform yang aman, andal, dan terpercaya untuk mempraktikkan semua yang sudah dipelajari. Dua exchange ini adalah pilihan yang kami percaya — bukan sekadar rekomendasikan.
+    </p>
+  </div>
+
+  <div class="exchange-grid">
+
+    <div class="exchange-card bybit">
+      <div class="ex-logo-wrap">
+        <div class="ex-logo">BY</div>
+        <div>
+          <div class="ex-name">Bybit</div>
+          <div class="ex-tagline">Pilihan Trader Profesional Indonesia</div>
+        </div>
+      </div>
+      <p class="ex-copy">
+        Bybit adalah rumah bagi trader yang serius. Likuiditas dalam, eksekusi cepat, dan antarmuka yang dirancang untuk mereka yang ingin bergerak dengan presisi — bukan sekadar klik-klik berharap profit.
+      </p>
+      <div class="ex-perks">
+        <div class="ex-perk"><span class="ex-perk-icon">⚡</span><span>Eksekusi order ultra-cepat, minim slippage</span></div>
+        <div class="ex-perk"><span class="ex-perk-icon">🔒</span><span>Keamanan berlapis dengan proteksi dana pengguna</span></div>
+        <div class="ex-perk"><span class="ex-perk-icon">📊</span><span>Chart TradingView terintegrasi langsung di platform</span></div>
+        <div class="ex-perk"><span class="ex-perk-icon">🎁</span><span>Bonus welcome eksklusif untuk pendaftaran via link ini</span></div>
+      </div>
+      <a href="https://partner.bybit-global.com/b/369global" target="_blank" class="btn-exchange">Daftar Bybit Sekarang →</a>
+    </div>
+
+    <div class="exchange-card mexc">
+      <div class="ex-logo-wrap">
+        <div class="ex-logo">MX</div>
+        <div>
+          <div class="ex-name">MEXC Global</div>
+          <div class="ex-tagline">Gerbang Altcoin Terlengkap di Asia</div>
+        </div>
+      </div>
+      <p class="ex-copy">
+        MEXC adalah surga bagi mereka yang ingin lebih dari sekadar BTC dan ETH. Ribuan token tersedia, termasuk altcoin early-stage yang bisa menjadi peluang sebelum dunia tahu namanya.
+      </p>
+      <div class="ex-perks">
+        <div class="ex-perk"><span class="ex-perk-icon">🌏</span><span>2.000+ token tersedia — terlengkap di kelasnya</span></div>
+        <div class="ex-perk"><span class="ex-perk-icon">💸</span><span>Fee trading 0% untuk spot di banyak pasangan</span></div>
+        <div class="ex-perk"><span class="ex-perk-icon">🚀</span><span>Listing altcoin baru lebih awal dari exchange lain</span></div>
+        <div class="ex-perk"><span class="ex-perk-icon">🇮🇩</span><span>Antarmuka Bahasa Indonesia, dukungan lokal tersedia</span></div>
+      </div>
+      <a href="https://www.mexc.fm/id-ID/acquisition/custom-sign-up?shareCode=mexc-1JoSs" target="_blank" class="btn-exchange">Daftar MEXC Global →</a>
+    </div>
+
+  </div>
+  <p class="ex-disclaimer">* Registrasi melalui link di atas mendukung Alpha Crypto 369 untuk terus menghadirkan konten edukasi gratis berkualitas tinggi.</p>
+</section>
+
 <!-- CTA -->
 <section class="cta-section">
   <div class="cta-bg"></div>
@@ -1570,4 +1823,4 @@
   });
 </script>
 </body>
-</html
+</html>
